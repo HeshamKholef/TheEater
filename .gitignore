@@ -1,0 +1,32 @@
+# Rust / Tauri
+/src-tauri/target/
+/src-tauri/gen/
+Cargo.lock
+**/*.rs.bk
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+*.deb
+*.exe
+*.dmg
+*.AppImage
+*.msi
+*.rpm
+*.tar.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key

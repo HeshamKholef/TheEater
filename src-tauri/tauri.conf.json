@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "app": {
+    "security": {
+      "csp": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'"
+    },
+    "windows": [
+      {
+        "fullscreen": false,
+        "height": 860,
+        "minHeight": 720,
+        "minWidth": 760,
+        "resizable": true,
+        "title": "The Eater",
+        "width": 1000
+      }
+    ]
+  },
+  "build": {
+    "beforeBuildCommand": "",
+    "beforeDevCommand": "",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../src"
+  },
+  "bundle": {
+    "active": true,
+    "category": "Game",
+    "copyright": "Copyright \u00a9 2026 Hesham Kholef / HotShells WSP",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.png"
+    ],
+    "linux": {
+      "deb": {
+        "depends": []
+      }
+    },
+    "longDescription": "The Eater is a polished classic Snake game. Steer the snake, eat the glowing food, grow longer, and chase your high score. No network, no telemetry \u2014 everything stays on your machine.",
+    "shortDescription": "The Eater \u2014 a polished classic Snake game",
+    "targets": [
+      "deb"
+    ]
+  },
+  "identifier": "com.theeater.app",
+  "productName": "The Eater",
+  "version": "1.0.0"
+}
